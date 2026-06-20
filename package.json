@@ -1,0 +1,33 @@
+{
+  "name": "@publishednft/mcp-literature-server",
+  "version": "1.1.0",
+  "description": "Open-source MCP literature knowledge-base server for Published NFT — search docs, NFT collections, Flow blockchain, pricing, bookmarks, decorations and the Published Daily newspaper.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://publishednft.io/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/publishednft/mcp-literature-server.git"
+  },
+  "bin": {
+    "mcp-literature-server": "dist/server.js"
+  },
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "tsx src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "serve": "node dist/server.js",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
